@@ -46,7 +46,7 @@ export const Carta = () => {
             <div className="carta-categoria__grid">
 
               <article className="carta-plato">
-                <img src="/img/sushi.jpg" alt="Sushi Variado" />
+                <img src={process.env.PUBLIC_URL + "/img/sushi.jpg"} alt="Sushi Variado"/>
                 <div className="carta-plato__body">
                   <h3>Sushi Variado</h3>
                   <span>$15</span>
@@ -58,7 +58,7 @@ export const Carta = () => {
               </article>
 
               <article className="carta-plato">
-                <img src="/img/sashimi.jpg" alt="Sashimi de Salmón" />
+                <img src={process.env.PUBLIC_URL + "/img/sashimi.jpg"} alt="Sashimi de Salmón" />
                 <div className="carta-plato__body">
                   <h3>Sashimi de Salmón</h3>
                   <span>$18</span>
@@ -70,7 +70,7 @@ export const Carta = () => {
               </article>
 
               <article className="carta-plato">
-                <img src="/img/california-roll.jpg" alt="California Roll" />
+                <img src={process.env.PUBLIC_URL + "/img/california-roll.jpg"} alt="California Roll" />
                 <div className="carta-plato__body">
                   <h3>California Roll</h3>
                   <span>$13</span>
@@ -82,7 +82,7 @@ export const Carta = () => {
               </article>
 
               <article className="carta-plato">
-                <img src="/img/spicy-tuna.jpg" alt="Spicy Tuna Roll" />
+                <img src={process.env.PUBLIC_URL + "/img/spicy-tuna.jpg"} alt="Spicy Tuna Roll" />
                 <div className="carta-plato__body">
                   <h3>Spicy Tuna Roll</h3>
                   <span>$14</span>
@@ -106,7 +106,7 @@ export const Carta = () => {
             <div className="carta-categoria__grid">
 
               <article className="carta-plato">
-                <img src="/img/ramen.jpg" alt="Ramen Tradicional" />
+                <img src={process.env.PUBLIC_URL + "/img/ramen.jpg"} alt="Ramen Tradicional"/>
                 <div className="carta-plato__body">
                   <h3>Ramen Tradicional</h3>
                   <span>$12</span>
@@ -118,7 +118,7 @@ export const Carta = () => {
               </article>
 
               <article className="carta-plato">
-                <img src="/img/ramen2.jpg" alt="Ramen Shoyu" />
+                <img src={process.env.PUBLIC_URL + "/img/ramen2.jpg"} alt="Ramen Shoyu" />
                 <div className="carta-plato__body">
                   <h3>Ramen Shoyu</h3>
                   <span>$11</span>
@@ -130,7 +130,7 @@ export const Carta = () => {
               </article>
 
               <article className="carta-plato">
-                <img src="/img/ramen-miso.jpg" alt="Ramen Miso" />
+                <img src={process.env.PUBLIC_URL + "/img/ramen-miso.jpg"} alt="Ramen Miso" />
                 <div className="carta-plato__body">
                   <h3>Ramen Miso</h3>
                   <span>$13</span>
@@ -142,7 +142,7 @@ export const Carta = () => {
               </article>
 
               <article className="carta-plato">
-                <img src="/img/ramen-picante.jpg" alt="Ramen Picante" />
+                <img src={process.env.PUBLIC_URL + "/img/ramen-picante.jpg"} alt="Ramen Picante" />
                 <div className="carta-plato__body">
                   <h3>Ramen Picante</h3>
                   <span>$14</span>
@@ -166,7 +166,7 @@ export const Carta = () => {
             <div className="carta-categoria__grid">
 
               <article className="carta-plato">
-                <img src="/img/tempura.jpg" alt="Tempura Camarón" />
+                <img src={process.env.PUBLIC_URL + "/img/tempura.jpg"} alt="Tempura Camarón" />
                 <div className="carta-plato__body">
                   <h3>Tempura Camarón</h3>
                   <span>$14</span>
@@ -178,7 +178,7 @@ export const Carta = () => {
               </article>
 
               <article className="carta-plato">
-                <img src="/img/tempura-verduras.jpg" alt="Tempura Verduras" />
+                <img src={process.env.PUBLIC_URL + "/img/tempura-verduras.jpg"} alt="Tempura Verduras" />
                 <div className="carta-plato__body">
                   <h3>Tempura Verduras</h3>
                   <span>$10</span>
@@ -190,7 +190,7 @@ export const Carta = () => {
               </article>
 
               <article className="carta-plato">
-                <img src="/img/tempura-pescado.jpg" alt="Tempura Pescado" />
+                <img src={process.env.PUBLIC_URL + "/img/tempura-pescado.jpg"} alt="Tempura Pescado" />
                 <div className="carta-plato__body">
                   <h3>Tempura Pescado</h3>
                   <span>$13</span>
@@ -202,7 +202,7 @@ export const Carta = () => {
               </article>
 
               <article className="carta-plato">
-                <img src="/img/tempura-mixta.jpg" alt="Tempura Mixta" />
+                <img src={process.env.PUBLIC_URL + "/img/tempura-mixta.jpg"} alt="Tempura Mixta" />
                 <div className="carta-plato__body">
                   <h3>Tempura Mixta</h3>
                   <span>$15</span>
@@ -226,7 +226,7 @@ export const Carta = () => {
             <div className="carta-categoria__grid">
 
               <article className="carta-plato">
-                <img src="/img/mochi.jpg" alt="Mochi" />
+                <img src={process.env.PUBLIC_URL + "/img/mochi.jpg"} alt="Mochi" />
                 <div className="carta-plato__body">
                   <h3>Mochi</h3>
                   <span>$6</span>
@@ -238,7 +238,7 @@ export const Carta = () => {
               </article>
 
               <article className="carta-plato">
-                <img src="/img/dorayaki.jpg" alt="Dorayaki" />
+                <img src={process.env.PUBLIC_URL + "/img/dorayaki.jpg"} alt="Dorayaki"  />
                 <div className="carta-plato__body">
                   <h3>Dorayaki</h3>
                   <span>$7</span>
@@ -250,7 +250,7 @@ export const Carta = () => {
               </article>
 
               <article className="carta-plato">
-                <img src="/img/helado-matcha.jpg" alt="Helado Matcha" />
+                <img src={process.env.PUBLIC_URL + "/img/helado-matcha.jpg"} alt="Helado Matcha" />
                 <div className="carta-plato__body">
                   <h3>Helado Matcha</h3>
                   <span>$5</span>
@@ -262,7 +262,7 @@ export const Carta = () => {
               </article>
 
               <article className="carta-plato">
-                <img src="/img/cheesecake-matcha.jpg" alt="Cheesecake Matcha" />
+                <img src={process.env.PUBLIC_URL + "/img/cheesecake-matcha.jpg"} alt="Cheesecake Matcha"/>
                 <div className="carta-plato__body">
                   <h3>Cheesecake Matcha</h3>
                   <span>$7</span>

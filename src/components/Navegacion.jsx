@@ -40,7 +40,7 @@ export const Navegacion = () => {
 
           <div className="navegacion__logo">
             <img
-              src="/img/logo.png"
+              src={process.env.PUBLIC_URL + "/img/logo.png"}
               alt="Sakura Sushi"
               className="navegacion__logo-img"
             />

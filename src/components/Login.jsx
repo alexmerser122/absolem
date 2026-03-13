@@ -47,7 +47,7 @@ export const Login = () => {
 
             <div className="login-card__logo">
               <img
-                src="/img/logo.png"
+                src={process.env.PUBLIC_URL + "/img/logo.png"}
                 alt="Sakura Sushi House"
                 className="login-card__logo-img"
               />

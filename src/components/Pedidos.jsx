@@ -10,25 +10,25 @@ export const Pedidos = () => {
   const [pedido, setPedido] = useState([]);
 
   const platos = [
-    { nombre:"Sushi Variado",precio:15,img:"/img/sushi.jpg"},
-    { nombre:"Sashimi de Salmón",precio:18,img:"/img/sashimi.jpg"},
-    { nombre:"California Roll",precio:13,img:"/img/california-roll.jpg"},
-    { nombre:"Spicy Tuna Roll",precio:14,img:"/img/spicy-tuna.jpg"},
+    { nombre:"Sushi Variado",precio:15,img: process.env.PUBLIC_URL + "/img/sushi.jpg"},
+    { nombre:"Sashimi de Salmón",precio:18,img: process.env.PUBLIC_URL + "/img/sashimi.jpg"},
+    { nombre:"California Roll",precio:13,img: process.env.PUBLIC_URL + "/img/california-roll.jpg"},
+    { nombre:"Spicy Tuna Roll",precio:14,img: process.env.PUBLIC_URL + "/img/spicy-tuna.jpg"},
 
-    { nombre:"Ramen Tradicional",precio:12,img:"/img/ramen.jpg"},
-    { nombre:"Ramen Shoyu",precio:11,img:"/img/ramen2.jpg"},
-    { nombre:"Ramen Miso",precio:13,img:"/img/ramen-miso.jpg"},
-    { nombre:"Ramen Picante",precio:14,img:"/img/ramen-picante.jpg"},
+    { nombre:"Ramen Tradicional",precio:12,img: process.env.PUBLIC_URL + "/img/ramen.jpg"},
+    { nombre:"Ramen Shoyu",precio:11,img: process.env.PUBLIC_URL + "/img/ramen2.jpg"},
+    { nombre:"Ramen Miso",precio:13,img: process.env.PUBLIC_URL + "/img/ramen-miso.jpg"},
+    { nombre:"Ramen Picante",precio:14,img: process.env.PUBLIC_URL + "/img/ramen-picante.jpg"},
 
-    { nombre:"Tempura Camarón",precio:14,img:"/img/tempura.jpg"},
-    { nombre:"Tempura Verduras",precio:10,img:"/img/tempura-verduras.jpg"},
-    { nombre:"Tempura Pescado",precio:13,img:"/img/tempura-pescado.jpg"},
-    { nombre:"Tempura Mixta",precio:15,img:"/img/tempura-mixta.jpg"},
+    { nombre:"Tempura Camarón",precio:14,img: process.env.PUBLIC_URL + "/img/tempura.jpg"},
+    { nombre:"Tempura Verduras",precio:10,img: process.env.PUBLIC_URL + "/img/tempura-verduras.jpg" },
+    { nombre:"Tempura Pescado",precio:13,img: process.env.PUBLIC_URL + "/img/tempura-pescado.jpg"},
+    { nombre:"Tempura Mixta",precio:15,img: process.env.PUBLIC_URL + "/img/tempura-mixta.jpg"},
 
-    { nombre:"Mochi",precio:6,img:"/img/mochi.jpg"},
-    { nombre:"Dorayaki",precio:7,img:"/img/dorayaki.jpg"},
-    { nombre:"Helado Matcha",precio:5,img:"/img/helado-matcha.jpg"},
-    { nombre:"Cheesecake Matcha",precio:7,img:"/img/cheesecake-matcha.jpg"}
+    { nombre:"Mochi",precio:6,img: process.env.PUBLIC_URL + "/img/mochi.jpg"},
+    { nombre:"Dorayaki",precio:7,img: process.env.PUBLIC_URL + "/img/dorayaki.jpg"},
+    { nombre:"Helado Matcha",precio:5,img: process.env.PUBLIC_URL + "/img/helado-matcha.jpg"},
+    { nombre:"Cheesecake Matcha",precio:7,img: process.env.PUBLIC_URL + "/img/cheesecake-matcha.jpg"}
   ];
 
   /* AGREGAR PRODUCTO */
